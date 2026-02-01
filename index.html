@@ -1,0 +1,1806 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DMAXX TOP UP - Top Up Game Termurah & Tercepat</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&family=Orbitron:wght@500;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary: #00b8ff;
+            --primary-dark: #0088cc;
+            --secondary: #ff3366;
+            --success: #00cc88;
+            --warning: #ffaa00;
+            --danger: #ff3333;
+            --dark: #0c0c0c;
+            --darker: #080808;
+            --light: #f8f9fa;
+            --gray: #6c757d;
+        }
+
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, var(--darker) 0%, #1a1a2e 100%);
+            color: var(--light);
+            min-height: 100vh;
+            overflow-x: hidden;
+            line-height: 1.6;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* Header Styles */
+        header {
+            background: rgba(15, 15, 25, 0.98);
+            padding: 18px 0;
+            border-bottom: 2px solid var(--primary);
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 5px 20px rgba(0, 184, 255, 0.15);
+            backdrop-filter: blur(10px);
+        }
+
+        .header-content {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            display: flex;
+            align-items: center;
+            gap: 15px;
+        }
+
+        .logo i {
+            font-size: 2.5rem;
+            color: var(--primary);
+            text-shadow: 0 0 15px rgba(0, 184, 255, 0.7);
+        }
+
+        .logo h1 {
+            font-family: 'Orbitron', sans-serif;
+            font-weight: 700;
+            font-size: 2.2rem;
+            background: linear-gradient(to right, var(--primary), #66d9ff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            letter-spacing: 1px;
+        }
+
+        .tagline {
+            color: #aaa;
+            font-size: 0.85rem;
+            margin-top: 5px;
+            letter-spacing: 0.5px;
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 30px;
+        }
+
+        .nav-links a {
+            color: #ddd;
+            text-decoration: none;
+            font-weight: 500;
+            transition: all 0.3s;
+            padding: 5px 0;
+            position: relative;
+            font-size: 0.95rem;
+        }
+
+        .nav-links a:hover {
+            color: var(--primary);
+        }
+
+        .nav-links a::after {
+            content: '';
+            position: absolute;
+            bottom: 0;
+            left: 0;
+            width: 0;
+            height: 2px;
+            background: var(--primary);
+            transition: width 0.3s;
+        }
+
+        .nav-links a:hover::after {
+            width: 100%;
+        }
+
+        .user-actions {
+            display: flex;
+            gap: 15px;
+            align-items: center;
+        }
+
+        .user-actions button {
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 6px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-size: 0.9rem;
+        }
+
+        .user-actions button:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 184, 255, 0.4);
+        }
+
+        .cart-icon {
+            position: relative;
+            font-size: 1.3rem;
+            color: var(--primary);
+            cursor: pointer;
+        }
+
+        .cart-count {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background: var(--secondary);
+            color: white;
+            font-size: 0.7rem;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+
+        /* Hero Section */
+        .hero {
+            padding: 60px 0 40px;
+            text-align: center;
+            background: radial-gradient(circle at center, rgba(0, 184, 255, 0.1) 0%, transparent 70%);
+        }
+
+        .hero h2 {
+            font-size: 2.5rem;
+            margin-bottom: 20px;
+            background: linear-gradient(to right, var(--primary), #ffffff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+        }
+
+        .hero p {
+            font-size: 1.1rem;
+            max-width: 800px;
+            margin: 0 auto 30px;
+            color: #ccc;
+            line-height: 1.6;
+        }
+
+        /* Features */
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+            margin: 40px 0;
+        }
+
+        .feature-card {
+            background: rgba(30, 30, 40, 0.7);
+            padding: 25px;
+            border-radius: 12px;
+            text-align: center;
+            border: 1px solid rgba(0, 184, 255, 0.2);
+            transition: all 0.3s;
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--primary);
+            box-shadow: 0 10px 25px rgba(0, 184, 255, 0.2);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--primary);
+            margin-bottom: 15px;
+        }
+
+        .feature-card h3 {
+            font-size: 1.3rem;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+
+        .feature-card p {
+            color: #aaa;
+            font-size: 0.9rem;
+        }
+
+        /* Games Section */
+        .section-title {
+            font-size: 2rem;
+            text-align: center;
+            margin: 50px 0 30px;
+            color: var(--primary);
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 80px;
+            height: 3px;
+            background: var(--primary);
+            border-radius: 3px;
+        }
+
+        .games-filter {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        .filter-btn {
+            background: rgba(255, 255, 255, 0.1);
+            color: #ddd;
+            border: none;
+            padding: 10px 20px;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s;
+            font-weight: 500;
+        }
+
+        .filter-btn.active, .filter-btn:hover {
+            background: var(--primary);
+            color: white;
+        }
+
+        .games-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 60px;
+        }
+
+        .game-card {
+            background: rgba(30, 30, 40, 0.8);
+            border-radius: 15px;
+            overflow: hidden;
+            transition: all 0.3s;
+            border: 1px solid rgba(0, 184, 255, 0.2);
+            position: relative;
+        }
+
+        .game-card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 25px rgba(0, 184, 255, 0.25);
+            border-color: var(--primary);
+        }
+
+        .game-badge {
+            position: absolute;
+            top: 15px;
+            right: 15px;
+            background: var(--secondary);
+            color: white;
+            padding: 5px 12px;
+            border-radius: 20px;
+            font-size: 0.8rem;
+            font-weight: 600;
+            z-index: 2;
+        }
+
+        .game-icon {
+            height: 140px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 4rem;
+            background: rgba(10, 10, 20, 0.9);
+            position: relative;
+            overflow: hidden;
+        }
+
+        .game-icon::after {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: 0;
+            right: 0;
+            bottom: 0;
+            background: linear-gradient(to bottom, transparent, rgba(0,0,0,0.7));
+        }
+
+        .game-info {
+            padding: 20px;
+        }
+
+        .game-title {
+            font-size: 1.4rem;
+            margin-bottom: 10px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .game-description {
+            color: #aaa;
+            font-size: 0.9rem;
+            margin-bottom: 15px;
+            line-height: 1.5;
+        }
+
+        .game-price {
+            color: var(--success);
+            font-weight: 700;
+            font-size: 1.5rem;
+            margin: 15px 0;
+        }
+
+        .game-price span {
+            font-size: 0.9rem;
+            color: #aaa;
+            font-weight: normal;
+            text-decoration: line-through;
+            margin-left: 8px;
+        }
+
+        .buy-button {
+            width: 100%;
+            background: var(--primary);
+            color: white;
+            border: none;
+            padding: 14px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            font-size: 1rem;
+        }
+
+        .buy-button:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 184, 255, 0.4);
+        }
+
+        /* QRIS Payment Section */
+        .qris-section {
+            background: linear-gradient(135deg, rgba(0, 184, 255, 0.1) 0%, rgba(102, 217, 255, 0.05) 100%);
+            padding: 50px 0;
+            border-radius: 20px;
+            margin: 60px 0;
+            border: 1px solid rgba(0, 184, 255, 0.2);
+        }
+
+        .qris-content {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 50px;
+        }
+
+        .qris-info {
+            flex: 1;
+        }
+
+        .qris-info h3 {
+            font-size: 2rem;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+
+        .qris-info p {
+            color: #ccc;
+            margin-bottom: 25px;
+            font-size: 1.1rem;
+        }
+
+        .qris-benefits {
+            list-style: none;
+            margin-bottom: 25px;
+        }
+
+        .qris-benefits li {
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            color: #ddd;
+        }
+
+        .qris-benefits li i {
+            color: var(--success);
+            font-size: 1.2rem;
+        }
+
+        .qris-image {
+            flex: 0 0 300px;
+            text-align: center;
+            background: white;
+            padding: 20px;
+            border-radius: 15px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+        }
+
+        .qris-image img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .qris-image p {
+            color: #333;
+            margin-top: 15px;
+            font-weight: 600;
+        }
+
+        /* Promo Banner */
+        .promo-banner {
+            background: linear-gradient(135deg, var(--primary) 0%, var(--primary-dark) 100%);
+            padding: 30px;
+            border-radius: 15px;
+            margin: 40px 0;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+            border: 2px solid white;
+        }
+
+        .promo-banner::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle, rgba(255,255,255,0.1) 1%, transparent 20%);
+            animation: rotate 20s linear infinite;
+        }
+
+        @keyframes rotate {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .promo-banner h3 {
+            font-size: 1.8rem;
+            margin-bottom: 15px;
+            position: relative;
+            z-index: 1;
+        }
+
+        .promo-banner p {
+            font-size: 1.1rem;
+            margin-bottom: 20px;
+            position: relative;
+            z-index: 1;
+            color: #e6f7ff;
+        }
+
+        .promo-code {
+            background: white;
+            color: var(--primary-dark);
+            padding: 12px 25px;
+            border-radius: 50px;
+            font-weight: 700;
+            font-size: 1.3rem;
+            display: inline-block;
+            margin: 10px 0;
+            position: relative;
+            z-index: 1;
+            border: 2px dashed var(--primary-dark);
+        }
+
+        /* Footer */
+        footer {
+            background: rgba(10, 10, 20, 0.98);
+            padding: 50px 0 20px;
+            margin-top: 80px;
+            border-top: 2px solid var(--primary);
+        }
+
+        .footer-content {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 40px;
+            margin-bottom: 40px;
+        }
+
+        .footer-column h3 {
+            font-size: 1.3rem;
+            margin-bottom: 20px;
+            color: var(--primary);
+        }
+
+        .footer-column ul {
+            list-style: none;
+        }
+
+        .footer-column ul li {
+            margin-bottom: 12px;
+        }
+
+        .footer-column ul li a {
+            color: #ccc;
+            text-decoration: none;
+            transition: color 0.3s;
+            font-size: 0.95rem;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .footer-column ul li a:hover {
+            color: var(--primary);
+        }
+
+        .social-icons {
+            display: flex;
+            gap: 15px;
+            margin-top: 20px;
+        }
+
+        .social-icons a {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 40px;
+            height: 40px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 50%;
+            color: var(--primary);
+            font-size: 1.2rem;
+            transition: all 0.3s;
+        }
+
+        .social-icons a:hover {
+            background: var(--primary);
+            color: #000;
+            transform: translateY(-3px);
+        }
+
+        .copyright {
+            text-align: center;
+            padding-top: 20px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            color: #888;
+            font-size: 0.9rem;
+        }
+
+        /* Modal Styles */
+        .modal {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0, 0, 0, 0.85);
+            z-index: 2000;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+            animation: fadeIn 0.3s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        .modal-content {
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            padding: 30px;
+            border-radius: 20px;
+            max-width: 500px;
+            width: 100%;
+            border: 2px solid var(--primary);
+            box-shadow: 0 20px 50px rgba(0, 184, 255, 0.3);
+            max-height: 90vh;
+            overflow-y: auto;
+            animation: slideUp 0.4s ease;
+        }
+
+        @keyframes slideUp {
+            from { transform: translateY(50px); opacity: 0; }
+            to { transform: translateY(0); opacity: 1; }
+        }
+
+        .modal-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 25px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+            padding-bottom: 15px;
+        }
+
+        .modal-title {
+            font-size: 1.5rem;
+            color: var(--primary);
+        }
+
+        .close-modal {
+            background: none;
+            border: none;
+            color: #fff;
+            font-size: 2rem;
+            cursor: pointer;
+            transition: color 0.3s;
+            line-height: 1;
+        }
+
+        .close-modal:hover {
+            color: var(--primary);
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        .form-group label {
+            display: block;
+            margin-bottom: 8px;
+            color: #ccc;
+            font-weight: 500;
+            font-size: 0.95rem;
+        }
+
+        .form-group input, .form-group select {
+            width: 100%;
+            padding: 14px 15px;
+            border-radius: 8px;
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            background: rgba(255, 255, 255, 0.08);
+            color: #fff;
+            font-size: 1rem;
+            transition: all 0.3s;
+        }
+
+        .form-group input:focus, .form-group select:focus {
+            outline: none;
+            border-color: var(--primary);
+            box-shadow: 0 0 0 3px rgba(0, 184, 255, 0.2);
+            background: rgba(255, 255, 255, 0.12);
+        }
+
+        .input-with-icon {
+            position: relative;
+        }
+
+        .input-icon {
+            position: absolute;
+            right: 15px;
+            top: 50%;
+            transform: translateY(-50%);
+            color: var(--primary);
+        }
+
+        .form-hint {
+            font-size: 0.85rem;
+            color: #aaa;
+            margin-top: 5px;
+            display: flex;
+            align-items: center;
+            gap: 5px;
+        }
+
+        .order-summary {
+            background: rgba(0, 184, 255, 0.1);
+            padding: 20px;
+            border-radius: 12px;
+            margin: 25px 0;
+            border-left: 4px solid var(--primary);
+        }
+
+        .summary-item {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 10px;
+            padding-bottom: 10px;
+            border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .summary-item.total {
+            font-weight: 700;
+            font-size: 1.2rem;
+            color: var(--success);
+            border-bottom: none;
+            padding-top: 10px;
+            margin-top: 10px;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+        }
+
+        .modal-footer {
+            display: flex;
+            justify-content: flex-end;
+            gap: 15px;
+            margin-top: 25px;
+        }
+
+        .modal-button {
+            padding: 14px 30px;
+            border-radius: 8px;
+            font-weight: 600;
+            cursor: pointer;
+            border: none;
+            transition: all 0.3s;
+            font-size: 1rem;
+            min-width: 120px;
+            text-align: center;
+        }
+
+        .modal-button.confirm {
+            background: var(--primary);
+            color: white;
+        }
+
+        .modal-button.confirm:hover {
+            background: var(--primary-dark);
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px rgba(0, 184, 255, 0.4);
+        }
+
+        .modal-button.cancel {
+            background: rgba(255, 255, 255, 0.1);
+            color: #fff;
+        }
+
+        .modal-button.cancel:hover {
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .modal-button:disabled {
+            background: #555;
+            color: #999;
+            cursor: not-allowed;
+            transform: none !important;
+            box-shadow: none !important;
+        }
+
+        /* QRIS Modal */
+        .qris-modal .modal-content {
+            max-width: 400px;
+            text-align: center;
+        }
+
+        .qris-code {
+            background: white;
+            padding: 25px;
+            border-radius: 15px;
+            margin: 20px 0;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+
+        .qris-code img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 10px;
+        }
+
+        .timer {
+            font-size: 1.5rem;
+            color: var(--warning);
+            font-weight: 700;
+            margin: 20px 0;
+        }
+
+        .payment-steps {
+            text-align: left;
+            margin: 20px 0;
+        }
+
+        .payment-steps ol {
+            padding-left: 20px;
+            color: #ccc;
+        }
+
+        .payment-steps li {
+            margin-bottom: 10px;
+        }
+
+        /* Notification */
+        .notification {
+            position: fixed;
+            top: 20px;
+            right: 20px;
+            padding: 18px 25px;
+            border-radius: 10px;
+            color: white;
+            font-weight: 500;
+            z-index: 3000;
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            transform: translateX(120%);
+            transition: transform 0.5s cubic-bezier(0.68, -0.55, 0.27, 1.55);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+            max-width: 400px;
+        }
+
+        .notification.show {
+            transform: translateX(0);
+        }
+
+        .notification.success {
+            background: linear-gradient(to right, var(--success), #00ffaa);
+            border-left: 5px solid #00ff88;
+        }
+
+        .notification.error {
+            background: linear-gradient(to right, var(--danger), #ff5252);
+            border-left: 5px solid #ff3333;
+        }
+
+        .notification.info {
+            background: linear-gradient(to right, var(--primary), #00b8ff);
+            border-left: 5px solid var(--primary);
+        }
+
+        .notification.warning {
+            background: linear-gradient(to right, var(--warning), #ffcc00);
+            border-left: 5px solid var(--warning);
+            color: #333;
+        }
+
+        /* Loading Spinner */
+        .spinner {
+            display: inline-block;
+            width: 20px;
+            height: 20px;
+            border: 3px solid rgba(255,255,255,.3);
+            border-radius: 50%;
+            border-top-color: var(--primary);
+            animation: spin 1s ease-in-out infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        /* Responsive */
+        @media (max-width: 992px) {
+            .header-content {
+                flex-direction: column;
+                gap: 20px;
+            }
+            
+            .nav-links {
+                gap: 20px;
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+            
+            .qris-content {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .qris-image {
+                flex: 0 0 auto;
+            }
+        }
+
+        @media (max-width: 768px) {
+            .games-grid {
+                grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+            }
+            
+            .hero h2 {
+                font-size: 2rem;
+            }
+            
+            .hero p {
+                font-size: 1rem;
+            }
+            
+            .features {
+                grid-template-columns: 1fr;
+            }
+            
+            .modal-content {
+                padding: 20px;
+            }
+            
+            .modal-footer {
+                flex-direction: column;
+            }
+            
+            .modal-button {
+                width: 100%;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .nav-links {
+                gap: 15px;
+            }
+            
+            .games-grid {
+                grid-template-columns: 1fr;
+            }
+            
+            .logo h1 {
+                font-size: 1.8rem;
+            }
+            
+            .section-title {
+                font-size: 1.7rem;
+            }
+            
+            .notification {
+                left: 20px;
+                right: 20px;
+                max-width: calc(100% - 40px);
+            }
+        }
+
+        /* Animations */
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        .pulse {
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        .float {
+            animation: float 3s ease-in-out infinite;
+        }
+    </style>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="fas fa-gamepad"></i>
+                    <div>
+                        <h1>DMAXX TOP UP</h1>
+                        <div class="tagline">Top Up Game Termurah & Tercepat - 100% Aman & Terpercaya</div>
+                    </div>
+                </div>
+                <nav class="nav-links">
+                    <a href="#"><i class="fas fa-home"></i> Beranda</a>
+                    <a href="#games"><i class="fas fa-gamepad"></i> Game</a>
+                    <a href="#promo"><i class="fas fa-gift"></i> Promo</a>
+                    <a href="#qris"><i class="fas fa-qrcode"></i> QRIS</a>
+                    <a href="#contact"><i class="fas fa-headset"></i> Bantuan</a>
+                </nav>
+                <div class="user-actions">
+                    <div class="cart-icon" id="cartIcon">
+                        <i class="fas fa-shopping-cart"></i>
+                        <div class="cart-count">0</div>
+                    </div>
+                    <button id="loginBtn"><i class="fas fa-user"></i> Masuk</button>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>TOP UP GAME #1 DI INDONESIA</h2>
+            <p>Layanan top up diamond, UC, CP, dan currency game lainnya dengan proses instan, harga termurah, dan pembayaran via QRIS tanpa biaya admin!</p>
+            
+            <!-- Features -->
+            <div class="features">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-bolt"></i>
+                    </div>
+                    <h3>Proses Instan</h3>
+                    <p>Diamond masuk dalam 1-5 menit setelah pembayaran berhasil</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-tags"></i>
+                    </div>
+                    <h3>Harga Termurah</h3>
+                    <p>Harga lebih murah dibandingkan toko top up lainnya</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-qrcode"></i>
+                    </div>
+                    <h3>QRIS Tanpa Fee</h3>
+                    <p>Bayar dengan QRIS tanpa biaya admin tambahan</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-shield-alt"></i>
+                    </div>
+                    <h3>100% Aman</h3>
+                    <p>Garansi uang kembali jika diamond tidak masuk</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Banner -->
+    <section class="container" id="promo">
+        <div class="promo-banner">
+            <h3><i class="fas fa-gem"></i> DISKON SPESIAL HARI INI!</h3>
+            <p>Gunakan kode promo di bawah untuk mendapatkan diskon tambahan 10% untuk semua produk</p>
+            <div class="promo-code">DMAXX10</div>
+            <p>Berlaku hingga 31 Desember 2023</p>
+        </div>
+    </section>
+
+    <!-- Games Section -->
+    <section class="container" id="games">
+        <h2 class="section-title">PILIH GAME FAVORIT ANDA</h2>
+        
+        <div class="games-filter">
+            <button class="filter-btn active" data-filter="all">Semua Game</button>
+            <button class="filter-btn" data-filter="mobile">Mobile Game</button>
+            <button class="filter-btn" data-filter="pc">PC Game</button>
+            <button class="filter-btn" data-filter="popular">Populer</button>
+        </div>
+        
+        <div class="games-grid" id="gamesContainer">
+            <!-- Game cards akan di-generate oleh JavaScript -->
+        </div>
+    </section>
+
+    <!-- QRIS Section -->
+    <section class="qris-section" id="qris">
+        <div class="container">
+            <div class="qris-content">
+                <div class="qris-info">
+                    <h3><i class="fas fa-qrcode"></i> BAYAR DENGAN QRIS</h3>
+                    <p>Nikmati kemudahan pembayaran dengan QRIS tanpa biaya admin tambahan! Proses lebih cepat dan aman.</p>
+                    
+                    <ul class="qris-benefits">
+                        <li><i class="fas fa-check-circle"></i> <strong>TANPA BIaya ADMIN</strong> - Tidak ada potongan tambahan</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>INSTAN & MUDAH</strong> - Scan dan bayar dalam hitungan detik</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>AMAN & TERPERCAYA</strong> - Transaksi terenkripsi dan terlindungi</li>
+                        <li><i class="fas fa-check-circle"></i> <strong>DUKUNG SEMUA BANK</strong> - OVO, Dana, GoPay, LinkAja, dan semua bank</li>
+                    </ul>
+                    
+                    <p><strong>Cara Bayar:</strong> Pilih produk → Masukkan ID game → Pilih QRIS → Scan kode → Diamond langsung masuk!</p>
+                </div>
+                
+                <div class="qris-image float">
+                    <img src="https://files.catbox.moe/8788t2.jpg" alt="QRIS DMAXX TOP UP" id="qrisImage">
+                    <p>Scan QRIS untuk pembayaran</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-column">
+                    <h3>DMAXX TOP UP</h3>
+                    <p style="color: #ccc; margin-bottom: 20px;">Platform top up game terpercaya dengan layanan 24/7, harga termurah, dan proses instan.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-telegram"></i></a>
+                        <a href="#"><i class="fab fa-discord"></i></a>
+                    </div>
+                </div>
+                <div class="footer-column">
+                    <h3>Layanan</h3>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Top Up Diamond</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Top Up UC</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Top Up CP</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Voucher Game</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Akun Game</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Bantuan</h3>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Cara Order</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> FAQ</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Syarat & Ketentuan</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Kebijakan Privasi</a></li>
+                        <li><a href="#"><i class="fas fa-chevron-right"></i> Hubungi Kami</a></li>
+                    </ul>
+                </div>
+                <div class="footer-column">
+                    <h3>Kontak</h3>
+                    <ul>
+                        <li><a href="#"><i class="fas fa-phone-alt"></i> +62 812-3456-7890</a></li>
+                        <li><a href="#"><i class="fas fa-envelope"></i> cs@dmaxx-topup.com</a></li>
+                        <li><a href="#"><i class="fas fa-clock"></i> Buka 24/7</a></li>
+                        <li><a href="#"><i class="fas fa-map-marker-alt"></i> Jakarta, Indonesia</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="copyright">
+                &copy; 2023 DMAXX TOP UP. Hak cipta dilindungi. Semua merek dagang adalah hak milik pemiliknya masing-masing.
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Pembelian -->
+    <div class="modal" id="purchaseModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Pembelian Diamond</h3>
+                <button class="close-modal" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="form-group">
+                    <label for="gameName">Game:</label>
+                    <input type="text" id="gameName" readonly>
+                </div>
+                
+                <div class="form-group">
+                    <label for="packageName">Paket Diamond:</label>
+                    <input type="text" id="packageName" readonly>
+                </div>
+                
+                <div class="form-group">
+                    <label for="userId">ID Game / User ID:</label>
+                    <div class="input-with-icon">
+                        <input type="text" id="userId" placeholder="Contoh: 123456789" maxlength="20" required>
+                        <div class="input-icon">
+                            <i class="fas fa-user"></i>
+                        </div>
+                    </div>
+                    <div class="form-hint">
+                        <i class="fas fa-info-circle"></i> Masukkan ID game Anda dengan benar
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="nickname">Nickname Game:</label>
+                    <input type="text" id="nickname" placeholder="Nickname Anda di game" required>
+                </div>
+                
+                <div class="form-group">
+                    <label for="zoneId">Zone ID / Server (opsional):</label>
+                    <input type="text" id="zoneId" placeholder="Contoh: 1234">
+                </div>
+                
+                <div class="order-summary">
+                    <div class="summary-item">
+                        <span>Produk:</span>
+                        <span id="summaryProduct">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Harga:</span>
+                        <span id="summaryPrice">-</span>
+                    </div>
+                    <div class="summary-item">
+                        <span>Diskon:</span>
+                        <span id="summaryDiscount">Rp 0</span>
+                    </div>
+                    <div class="summary-item total">
+                        <span>Total Bayar:</span>
+                        <span id="summaryTotal">-</span>
+                    </div>
+                </div>
+                
+                <div class="form-group">
+                    <label>Metode Pembayaran:</label>
+                    <div style="display: flex; align-items: center; gap: 15px; margin-top: 10px;">
+                        <div style="flex: 1; text-align: center; padding: 15px; background: rgba(0, 184, 255, 0.1); border-radius: 10px; border: 2px solid var(--primary);">
+                            <i class="fas fa-qrcode" style="font-size: 2rem; color: var(--primary); margin-bottom: 10px;"></i>
+                            <div style="font-weight: bold; color: var(--primary);">QRIS</div>
+                            <div style="font-size: 0.9rem; color: #aaa; margin-top: 5px;">TANPA BIaya ADMIN</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-button cancel" id="cancelPurchase">Batal</button>
+                <button class="modal-button confirm" id="confirmPurchase">BAYAR VIA QRIS</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Modal QRIS -->
+    <div class="modal qris-modal" id="qrisModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 class="modal-title">Pembayaran QRIS</h3>
+                <button class="close-modal" id="closeQrisModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <p>Scan QR code di bawah ini untuk melakukan pembayaran:</p>
+                
+                <div class="qris-code">
+                    <img src="https://files.catbox.moe/8788t2.jpg" alt="QRIS Payment">
+                </div>
+                
+                <div class="timer" id="paymentTimer">05:00</div>
+                
+                <p style="color: var(--warning); font-weight: bold;">Selesaikan pembayaran dalam waktu 5 menit</p>
+                
+                <div class="payment-steps">
+                    <p><strong>Cara Bayar:</strong></p>
+                    <ol>
+                        <li>Buka aplikasi bank/e-wallet di ponsel Anda</li>
+                        <li>Pilih fitur "Scan QRIS"</li>
+                        <li>Arahkan kamera ke kode QR di atas</li>
+                        <li>Konfirmasi pembayaran</li>
+                        <li>Tunggu proses verifikasi otomatis</li>
+                    </ol>
+                </div>
+                
+                <div style="background: rgba(0, 184, 255, 0.1); padding: 15px; border-radius: 10px; margin-top: 20px;">
+                    <p><strong>Total Pembayaran:</strong> <span id="qrisTotalAmount" style="color: var(--success); font-weight: bold; font-size: 1.2rem;">-</span></p>
+                </div>
+            </div>
+            <div class="modal-footer">
+                <button class="modal-button cancel" id="cancelPayment">Batal Pembayaran</button>
+                <button class="modal-button confirm" id="paymentDone">SUDAH BAYAR</button>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification -->
+    <div class="notification" id="notification"></div>
+
+    <script>
+        // Data game dengan semua diamond dan currency
+        const games = [
+            {
+                id: 1,
+                name: "Free Fire",
+                icon: "fas fa-fire",
+                color: "#ff6600",
+                category: ["mobile", "popular"],
+                description: "Top up diamond Free Fire instan. Dapatkan skin, karakter, dan lebih banyak lagi!",
+                packages: [
+                    { diamonds: "5 Diamond", price: "Rp 1.500", original: "Rp 2.000" },
+                    { diamonds: "25 Diamond", price: "Rp 7.000", original: "Rp 8.500" },
+                    { diamonds: "100 Diamond", price: "Rp 25.000", original: "Rp 30.000" },
+                    { diamonds: "500 Diamond", price: "Rp 120.000", original: "Rp 140.000" },
+                    { diamonds: "1000 Diamond", price: "Rp 230.000", original: "Rp 270.000" }
+                ]
+            },
+            {
+                id: 2,
+                name: "Mobile Legends",
+                icon: "fas fa-crown",
+                color: "#ffcc00",
+                category: ["mobile", "popular"],
+                description: "Beli diamond Mobile Legends dengan cepat. Dapatkan hero, skin, dan emote!",
+                packages: [
+                    { diamonds: "10 Diamond", price: "Rp 2.500", original: "Rp 3.000" },
+                    { diamonds: "50 Diamond", price: "Rp 12.000", original: "Rp 14.000" },
+                    { diamonds: "200 Diamond", price: "Rp 45.000", original: "Rp 50.000" },
+                    { diamonds: "500 Diamond", price: "Rp 110.000", original: "Rp 125.000" },
+                    { diamonds: "1000 Diamond", price: "Rp 210.000", original: "Rp 240.000" }
+                ]
+            },
+            {
+                id: 3,
+                name: "PUBG Mobile",
+                icon: "fas fa-crosshairs",
+                color: "#33cc33",
+                category: ["mobile", "popular"],
+                description: "Top up UC untuk PUBG Mobile. Dapatkan outfit, skin senjata, dan lebih banyak lagi!",
+                packages: [
+                    { diamonds: "60 UC", price: "Rp 10.000", original: "Rp 12.000" },
+                    { diamonds: "325 UC", price: "Rp 50.000", original: "Rp 60.000" },
+                    { diamonds: "660 UC", price: "Rp 100.000", original: "Rp 120.000" },
+                    { diamonds: "1800 UC", price: "Rp 250.000", original: "Rp 300.000" }
+                ]
+            },
+            {
+                id: 4,
+                name: "Valorant",
+                icon: "fas fa-bullseye",
+                color: "#ff3333",
+                category: ["pc", "popular"],
+                description: "Beli Valorant Points (VP) untuk skin, battle pass, dan agen.",
+                packages: [
+                    { diamonds: "125 VP", price: "Rp 20.000", original: "Rp 25.000" },
+                    { diamonds: "650 VP", price: "Rp 100.000", original: "Rp 120.000" },
+                    { diamonds: "1375 VP", price: "Rp 200.000", original: "Rp 240.000" },
+                    { diamonds: "2350 VP", price: "Rp 340.000", original: "Rp 400.000" }
+                ]
+            },
+            {
+                id: 5,
+                name: "Genshin Impact",
+                icon: "fas fa-wind",
+                color: "#33ccff",
+                category: ["pc", "mobile"],
+                description: "Top up Genesis Crystals untuk karakter, senjata, dan sumber daya.",
+                packages: [
+                    { diamonds: "60 Crystals", price: "Rp 15.000", original: "Rp 18.000" },
+                    { diamonds: "300 Crystals", price: "Rp 75.000", original: "Rp 90.000" },
+                    { diamonds: "980 Crystals", price: "Rp 240.000", original: "Rp 290.000" },
+                    { diamonds: "1980 Crystals", price: "Rp 480.000", original: "Rp 580.000" }
+                ]
+            },
+            {
+                id: 6,
+                name: "Call of Duty Mobile",
+                icon: "fas fa-gun",
+                color: "#3366ff",
+                category: ["mobile"],
+                description: "Beli CP untuk Call of Duty Mobile. Dapatkan battle pass dan skin operator.",
+                packages: [
+                    { diamonds: "80 CP", price: "Rp 15.000", original: "Rp 18.000" },
+                    { diamonds: "400 CP", price: "Rp 75.000", original: "Rp 90.000" },
+                    { diamonds: "810 CP", price: "Rp 150.000", original: "Rp 180.000" },
+                    { diamonds: "2200 CP", price: "Rp 400.000", original: "Rp 480.000" }
+                ]
+            },
+            {
+                id: 7,
+                name: "Roblox",
+                icon: "fas fa-cube",
+                color: "#cc3300",
+                category: ["pc", "mobile"],
+                description: "Dapatkan Robux untuk game Roblox, item, dan aksesori avatar.",
+                packages: [
+                    { diamonds: "80 Robux", price: "Rp 10.000", original: "Rp 12.000" },
+                    { diamonds: "400 Robux", price: "Rp 50.000", original: "Rp 60.000" },
+                    { diamonds: "800 Robux", price: "Rp 100.000", original: "Rp 120.000" },
+                    { diamonds: "2000 Robux", price: "Rp 250.000", original: "Rp 300.000" }
+                ]
+            },
+            {
+                id: 8,
+                name: "League of Legends",
+                icon: "fas fa-fist-raised",
+                color: "#cc9900",
+                category: ["pc"],
+                description: "Beli RP untuk League of Legends. Dapatkan champion, skin, dan lebih banyak lagi!",
+                packages: [
+                    { diamonds: "250 RP", price: "Rp 30.000", original: "Rp 35.000" },
+                    { diamonds: "650 RP", price: "Rp 75.000", original: "Rp 90.000" },
+                    { diamonds: "1380 RP", price: "Rp 150.000", original: "Rp 180.000" },
+                    { diamonds: "2800 RP", price: "Rp 300.000", original: "Rp 360.000" }
+                ]
+            },
+            {
+                id: 9,
+                name: "Point Blank",
+                icon: "fas fa-crosshairs",
+                color: "#9966ff",
+                category: ["pc"],
+                description: "Top up PB Cash untuk Point Blank. Dapatkan skin senjata dan item eksklusif.",
+                packages: [
+                    { diamonds: "100 PB Cash", price: "Rp 10.000", original: "Rp 12.000" },
+                    { diamonds: "500 PB Cash", price: "Rp 45.000", original: "Rp 55.000" },
+                    { diamonds: "1000 PB Cash", price: "Rp 90.000", original: "Rp 110.000" },
+                    { diamonds: "5000 PB Cash", price: "Rp 430.000", original: "Rp 520.000" }
+                ]
+            },
+            {
+                id: 10,
+                name: "Apex Legends",
+                icon: "fas fa-rocket",
+                color: "#ff3366",
+                category: ["pc", "popular"],
+                description: "Beli Apex Coins untuk Apex Legends. Dapatkan legend, skin, dan battle pass.",
+                packages: [
+                    { diamonds: "500 Apex Coins", price: "Rp 65.000", original: "Rp 80.000" },
+                    { diamonds: "1000 Apex Coins", price: "Rp 130.000", original: "Rp 160.000" },
+                    { diamonds: "2000 Apex Coins", price: "Rp 260.000", original: "Rp 320.000" },
+                    { diamonds: "4000 Apex Coins", price: "Rp 520.000", original: "Rp 640.000" }
+                ]
+            },
+            {
+                id: 11,
+                name: "Honkai: Star Rail",
+                icon: "fas fa-star",
+                color: "#ff66cc",
+                category: ["pc", "mobile"],
+                description: "Top up Oneiric Shard untuk Honkai: Star Rail. Dapatkan karakter dan light cone.",
+                packages: [
+                    { diamonds: "60 Shards", price: "Rp 15.000", original: "Rp 18.000" },
+                    { diamonds: "300 Shards", price: "Rp 75.000", original: "Rp 90.000" },
+                    { diamonds: "980 Shards", price: "Rp 240.000", original: "Rp 290.000" },
+                    { diamonds: "1980 Shards", price: "Rp 480.000", original: "Rp 580.000" }
+                ]
+            },
+            {
+                id: 12,
+                name: "Ragnarok M",
+                icon: "fas fa-hat-wizard",
+                color: "#ff9933",
+                category: ["mobile"],
+                description: "Top up BCC untuk Ragnarok M Eternal Love. Dapatkan item dan costume eksklusif.",
+                packages: [
+                    { diamonds: "10 BCC", price: "Rp 10.000", original: "Rp 12.000" },
+                    { diamonds: "50 BCC", price: "Rp 45.000", original: "Rp 55.000" },
+                    { diamonds: "100 BCC", price: "Rp 90.000", original: "Rp 110.000" },
+                    { diamonds: "500 BCC", price: "Rp 430.000", original: "Rp 520.000" }
+                ]
+            }
+        ];
+
+        // Variabel global
+        let cart = [];
+        let currentOrder = null;
+        let paymentTimer = null;
+        let timeLeft = 300; // 5 menit dalam detik
+
+        // Elemen DOM
+        const gamesContainer = document.getElementById('gamesContainer');
+        const purchaseModal = document.getElementById('purchaseModal');
+        const qrisModal = document.getElementById('qrisModal');
+        const closeModal = document.getElementById('closeModal');
+        const closeQrisModal = document.getElementById('closeQrisModal');
+        const cancelPurchase = document.getElementById('cancelPurchase');
+        const cancelPayment = document.getElementById('cancelPayment');
+        const confirmPurchase = document.getElementById('confirmPurchase');
+        const paymentDone = document.getElementById('paymentDone');
+        const cartIcon = document.getElementById('cartIcon');
+        const cartCount = cartIcon.querySelector('.cart-count');
+        const notification = document.getElementById('notification');
+        const filterButtons = document.querySelectorAll('.filter-btn');
+        const loginBtn = document.getElementById('loginBtn');
+
+        // Inisialisasi
+        document.addEventListener('DOMContentLoaded', function() {
+            generateGameCards();
+            setupEventListeners();
+            loadCart();
+            updateCartCount();
+        });
+
+        // Generate kartu game
+        function generateGameCards(filter = 'all') {
+            gamesContainer.innerHTML = '';
+            
+            const filteredGames = filter === 'all' 
+                ? games 
+                : games.filter(game => game.category.includes(filter));
+            
+            filteredGames.forEach(game => {
+                const randomPackage = game.packages[Math.floor(Math.random() * game.packages.length)];
+                
+                const gameCard = document.createElement('div');
+                gameCard.className = 'game-card';
+                gameCard.dataset.category = game.category.join(' ');
+                
+                gameCard.innerHTML = `
+                    <div class="game-badge">TERMURAH</div>
+                    <div class="game-icon" style="color: ${game.color}">
+                        <i class="${game.icon}"></i>
+                    </div>
+                    <div class="game-info">
+                        <h3 class="game-title">
+                            <i class="${game.icon}"></i> ${game.name}
+                        </h3>
+                        <p class="game-description">${game.description}</p>
+                        <div class="game-price">
+                            ${randomPackage.price}
+                            <span>${randomPackage.original}</span>
+                        </div>
+                        <button class="buy-button" data-game="${game.name}" data-package="${randomPackage.diamonds}" data-price="${randomPackage.price}">
+                            <i class="fas fa-shopping-cart"></i> BELI SEKARANG
+                        </button>
+                    </div>
+                `;
+                
+                gamesContainer.appendChild(gameCard);
+            });
+            
+            // Tambahkan event listener ke tombol beli
+            document.querySelectorAll('.buy-button').forEach(button => {
+                button.addEventListener('click', function() {
+                    const game = this.dataset.game;
+                    const packageName = this.dataset.package;
+                    const price = this.dataset.price;
+                    
+                    openPurchaseModal(game, packageName, price);
+                });
+            });
+        }
+
+        // Setup event listeners
+        function setupEventListeners() {
+            // Filter game
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    this.classList.add('active');
+                    generateGameCards(this.dataset.filter);
+                });
+            });
+            
+            // Modal pembelian
+            closeModal.addEventListener('click', () => closePurchaseModal());
+            cancelPurchase.addEventListener('click', () => closePurchaseModal());
+            
+            // Modal QRIS
+            closeQrisModal.addEventListener('click', () => closeQrisModalFunc());
+            cancelPayment.addEventListener('click', () => cancelPaymentFunc());
+            
+            // Tombol konfirmasi pembelian
+            confirmPurchase.addEventListener('click', () => processPurchase());
+            
+            // Tombol pembayaran selesai
+            paymentDone.addEventListener('click', () => completePayment());
+            
+            // Tombol login
+            loginBtn.addEventListener('click', () => {
+                showNotification("Fitur login akan segera hadir!", "info");
+            });
+            
+            // Cart icon
+            cartIcon.addEventListener('click', () => {
+                if (cart.length > 0) {
+                    showNotification(`Anda memiliki ${cart.length} item di keranjang`, "info");
+                } else {
+                    showNotification("Keranjang belanja Anda kosong", "warning");
+                }
+            });
+            
+            // Validasi form saat input
+            document.getElementById('userId').addEventListener('input', validateForm);
+            document.getElementById('nickname').addEventListener('input', validateForm);
+        }
+
+        // Buka modal pembelian
+        function openPurchaseModal(game, packageName, price) {
+            // Cari game yang dipilih
+            const selectedGame = games.find(g => g.name === game);
+            const selectedPackage = selectedGame.packages.find(p => p.diamonds === packageName);
+            
+            // Set nilai form
+            document.getElementById('gameName').value = game;
+            document.getElementById('packageName').value = packageName;
+            document.getElementById('summaryProduct').textContent = `${packageName} ${game}`;
+            document.getElementById('summaryPrice').textContent = price;
+            
+            // Hitung diskon
+            const originalPrice = extractPrice(selectedPackage.original);
+            const discountedPrice = extractPrice(price);
+            const discount = originalPrice - discountedPrice;
+            document.getElementById('summaryDiscount').textContent = `-Rp ${discount.toLocaleString('id-ID')}`;
+            document.getElementById('summaryTotal').textContent = price;
+            
+            // Reset form
+            document.getElementById('userId').value = '';
+            document.getElementById('nickname').value = '';
+            document.getElementById('zoneId').value = '';
+            
+            // Tampilkan modal
+            purchaseModal.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Tutup modal pembelian
+        function closePurchaseModal() {
+            purchaseModal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Validasi form
+        function validateForm() {
+            const userId = document.getElementById('userId').value.trim();
+            const nickname = document.getElementById('nickname').value.trim();
+            
+            confirmPurchase.disabled = !(userId && nickname);
+        }
+
+        // Proses pembelian
+        function processPurchase() {
+            const userId = document.getElementById('userId').value.trim();
+            const nickname = document.getElementById('nickname').value.trim();
+            const zoneId = document.getElementById('zoneId').value.trim();
+            const game = document.getElementById('gameName').value;
+            const packageName = document.getElementById('packageName').value;
+            const total = document.getElementById('summaryTotal').textContent;
+            
+            if (!userId || !nickname) {
+                showNotification("Harap lengkapi ID game dan nickname!", "error");
+                return;
+            }
+            
+            // Simpan order
+            currentOrder = {
+                id: generateOrderId(),
+                game,
+                package: packageName,
+                userId,
+                nickname,
+                zoneId,
+                total,
+                status: 'pending',
+                date: new Date().toLocaleString('id-ID')
+            };
+            
+            // Tutup modal pembelian
+            closePurchaseModal();
+            
+            // Buka modal QRIS
+            openQrisModal();
+        }
+
+        // Buka modal QRIS
+        function openQrisModal() {
+            document.getElementById('qrisTotalAmount').textContent = currentOrder.total;
+            
+            // Reset timer
+            timeLeft = 300;
+            updatePaymentTimer();
+            
+            // Mulai timer
+            paymentTimer = setInterval(() => {
+                timeLeft--;
+                updatePaymentTimer();
+                
+                if (timeLeft <= 0) {
+                    clearInterval(paymentTimer);
+                    showNotification("Waktu pembayaran telah habis!", "error");
+                    closeQrisModalFunc();
+                }
+            }, 1000);
+            
+            // Tampilkan modal
+            qrisModal.style.display = 'flex';
+            document.body.style.overflow = 'hidden';
+        }
+
+        // Update timer pembayaran
+        function updatePaymentTimer() {
+            const minutes = Math.floor(timeLeft / 60);
+            const seconds = timeLeft % 60;
+            document.getElementById('paymentTimer').textContent = 
+                `${minutes.toString().padStart(2, '0')}:${seconds.toString().padStart(2, '0')}`;
+            
+            // Ubah warna saat waktu hampir habis
+            if (timeLeft < 60) {
+                document.getElementById('paymentTimer').style.color = 'var(--danger)';
+            }
+        }
+
+        // Tutup modal QRIS
+        function closeQrisModalFunc() {
+            if (paymentTimer) {
+                clearInterval(paymentTimer);
+            }
+            qrisModal.style.display = 'none';
+            document.body.style.overflow = 'auto';
+        }
+
+        // Batalkan pembayaran
+        function cancelPaymentFunc() {
+            closeQrisModalFunc();
+            showNotification("Pembayaran dibatalkan", "warning");
+        }
+
+        // Selesaikan pembayaran
+        function completePayment() {
+            if (paymentTimer) {
+                clearInterval(paymentTimer);
+            }
+            
+            // Update status order
+            currentOrder.status = 'paid';
+            currentOrder.paidAt = new Date().toLocaleString('id-ID');
+            
+            // Tambahkan ke keranjang
+            addToCart(currentOrder);
+            
+            // Tutup modal
+            closeQrisModalFunc();
+            
+            // Tampilkan notifikasi sukses
+            showNotification(
+                `✅ Pembayaran berhasil! Diamond akan dikirim ke ID ${currentOrder.userId} dalam 1-5 menit.`, 
+                "success"
+            );
+            
+            // Simulasi pengiriman diamond
+            simulateDiamondDelivery();
+        }
+
+        // Simulasi pengiriman diamond
+        function simulateDiamondDelivery() {
+            setTimeout(() => {
+                currentOrder.status = 'completed';
+                currentOrder.deliveredAt = new Date().toLocaleString('id-ID');
+                
+                showNotification(
+                    `🎉 Diamond telah berhasil dikirim ke akun Anda! Terima kasih telah berbelanja di DMAXX TOP UP.`, 
+                    "success"
+                );
+            }, 3000); // 3 detik simulasi
+        }
+
+        // Tambahkan ke keranjang
+        function addToCart(order) {
+            cart.push(order);
+            saveCart();
+            updateCartCount();
+        }
+
+        // Update jumlah keranjang
+        function updateCartCount() {
+            cartCount.textContent = cart.length;
+        }
+
+        // Simpan keranjang ke localStorage
+        function saveCart() {
+            localStorage.setItem('dmaxx_cart', JSON.stringify(cart));
+        }
+
+        // Load keranjang dari localStorage
+        function loadCart() {
+            const savedCart = localStorage.getItem('dmaxx_cart');
+            if (savedCart) {
+                cart = JSON.parse(savedCart);
+            }
+        }
+
+        // Generate ID order
+        function generateOrderId() {
+            return 'DMX-' + Date.now().toString().slice(-8) + Math.floor(Math.random() * 1000).toString().padStart(3, '0');
+        }
+
+        // Ekstrak harga dari string
+        function extractPrice(priceString) {
+            const price = priceString.replace(/[^0-9]/g, '');
+            return parseInt(price) || 0;
+        }
+
+        // Tampilkan notifikasi
+        function showNotification(message, type) {
+            notification.innerHTML = `
+                <i class="fas fa-${type === 'success' ? 'check-circle' : type === 'error' ? 'exclamation-circle' : type === 'warning' ? 'exclamation-triangle' : 'info-circle'}"></i>
+                <span>${message}</span>
+            `;
+            notification.className = `notification ${type} show`;
+            
+            setTimeout(() => {
+                notification.classList.remove('show');
+            }, 5000);
+        }
+
+        // Fungsi untuk menangani error gambar QRIS
+        document.getElementById('qrisImage').onerror = function() {
+            this.src = 'https://api.qrserver.com/v1/create-qr-code/?size=300x300&data=DMAXXTOPUP123456789';
+            showNotification("Gambar QRIS default digunakan", "info");
+        };
+    </script>
+</body>
+  </html>
